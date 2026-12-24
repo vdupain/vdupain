@@ -3,7 +3,7 @@
                 -+*++*#*#%%**                         ────────────
                +*+=--+**##***++                       Job:      DevOps/SRE/Platform Engineer
               #*===-----------+                       Location: Trosly Breuil, France
-              #*+--------------=                      Uptime:   52 years, 0 months, 6 days
+              #*+--------------=                      Uptime:   52 years, 0 months, 7 days
              *#*+=+=-----------=                      Blog:     blog.vincentdupain.com
              *#%%++++*#+++++++=*                      GitHub:   @vdupain
              =*+*=+##*%=++**%++*                      Contact:  vince9p+contact@pm.me
